@@ -1,6 +1,5 @@
 # Secure ECDSA Vault on OP-TEE
 
-Course project for CSE-867 Hardware Security.
 A Trusted Application (Secure World) that generates an ECDSA P-256 key pair
 and signs/verifies messages for a Normal World client. The private key is
 never returned by any command.
